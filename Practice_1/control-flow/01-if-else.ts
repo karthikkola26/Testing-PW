@@ -22,4 +22,6 @@ if (browserName === 'chromium') {
 
 // Practice: write an if/else that prints "Pass" when score >= 40
 const score: number = 55;
+
+const score1: number = 54;
 // TODO

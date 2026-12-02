@@ -28,5 +28,5 @@ switch (role) {
 }
 
 // Practice: switch on a day number (1-7) and print the day name
-const day: number = 3;
+const day: number = 4;
 // TODO

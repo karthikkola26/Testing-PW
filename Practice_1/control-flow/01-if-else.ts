@@ -25,3 +25,4 @@ const score: number = 55;
 
 const score1: number = 54;
 // TODO
+const score2: number = 54;
